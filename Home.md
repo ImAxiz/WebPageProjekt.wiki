@@ -29,16 +29,16 @@ Ressursd: üks arendaja
 
 MoSCoW
  must have:
-  Avaleht
-  Uudiste leht
-  Kontakt leht
- 
+  Avaleht.
+  Uudiste leht.
+  Kontakt leht.
+
  should have:
-  Avaleht
-  Uudiste leht
-  Kontakt leht
+  Avaleht.
+  Uudiste leht.
+  Kontakt leht.
 
  wont have:
-  An account system
-  Comments
-  Advertisements
+  An account system.
+  Comments.
+  Advertisements.
